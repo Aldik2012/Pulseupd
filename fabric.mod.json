@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "pulse",
+  "version": "${version}",
+  "name": "Pulse Visuals",
+  "description": "Visual client: HUD, ClickGUI, pulse effects",
+  "authors": [
+    "catalman"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.catalman.pulse.PulseClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "mixins": [
+    "pulse.mixins.json"
+  ]
+}
